@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Cronômetro</string>
+    <string name="start">Iniciar</string>
+    <string name="pause">Pausar</string>
+    <string name="reset">Zerar</string>
+    <string name="lap">Volta</string>
+    <string name="pip">Modo sobreposto</string>
+    <string name="tap_hint">Toque no tempo para iniciar ou pausar</string>
+    <string name="pip_unsupported">Modo sobreposto não disponível neste aparelho</string>
+</resources>
